@@ -6,3 +6,5 @@ api_code_editor/__pycache__/
 speech_portion/__pycache__/
 nlp_confidence_checker/.pytest_cache/
 speech_portion/.env
+deepgram-stt.html
+deepgram-tts.html
